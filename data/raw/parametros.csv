@@ -1,0 +1,9 @@
+clave,valor,unidad,fuente
+velocidad_max_kmh,80,km/h,https://es.wikipedia.org/wiki/MM-2X
+velocidad_comercial_kmh,35,km/h,Calculada (39.3 km / 67 min) y contrastada con Metrorrey
+velocidad_marcha_kmh,48,km/h,Calibrada para reproducir tiempos totales oficiales al sumar parada en estacion
+tiempo_parada_estacion_min,0.5,min,Referencia TCQSM (dwell time ferroviario urbano)
+espera_hora_punta_min,2.03,min,https://es.wikipedia.org/wiki/Metrorrey
+espera_hora_valle_min,5.0,min,https://elmetromonterrey.com/horario-metro-monterrey/
+penalizacion_clima_elevada_min,1.5,min,modelado propio del grupo (Apartado 3)
+penalizacion_no_accesible_min,12,min,modelado propio del grupo (Apartado 3)
