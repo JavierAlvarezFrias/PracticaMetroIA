@@ -164,7 +164,7 @@
       "y": 655,
       "lat": 25.683912,
       "lon": -100.296772,
-      "accesible": true
+      "accesible": false
     },
     "Parque Fundidora": {
       "subterranea": false,
