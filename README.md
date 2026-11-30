@@ -14,6 +14,7 @@ Aplicación web interactiva en Python y Streamlit para calcular rutas óptimas e
 ```bash
 pip install -r requirements.txt
 python main.py
+```
 
 ## Enlace a la aplicación
 https://metrorrey-grupo7-copia.streamlit.app/
