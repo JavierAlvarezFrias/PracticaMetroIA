@@ -17,4 +17,4 @@ python main.py
 ```
 
 ## Enlace a la aplicación
-https://metrorrey-grupo7-copia.streamlit.app/
+https://metrorreygrupo7.streamlit.app/
