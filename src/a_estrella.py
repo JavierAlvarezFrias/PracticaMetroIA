@@ -3,7 +3,7 @@ import json
 import math
 from pathlib import Path
 
-RUTA_JSON = Path(__file__).resolve().parent / "datos_metrorrey.json"
+RUTA_JSON = Path(__file__).resolve().parent.parent / "data" / "datos_metrorrey.json"
 with open(RUTA_JSON, "r", encoding="utf-8") as f:
     DATOS = json.load(f)
 
