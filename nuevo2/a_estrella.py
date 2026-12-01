@@ -78,8 +78,8 @@ def calcular_ruta_a_estrella(origen: str, destino: str, criterios: dict | None =
     if criterios.get("es_hora_punta"):
         espera_ini += 4.0
     pen_clima = PARAMETROS["penalizacion_clima_elevada_min"] * 0.35 if lluvia else 0.0
-    pen_acc = max(PARAMETROS["penalizacion_no_accesible_min"], 60.0) if mov_red else 0.0
-    pen_sub = 120.0 if evitar_sub else 0.0
+    pen_acc = max(PARAMETROS["penalizacion_no_accesible_min"], 500.0) if mov_red else 0.0
+    pen_sub = 60.0 if evitar_sub else 0.0
 
     abierta = [(espera_ini + heuristica(origen_ef, destino_ef), espera_ini, espera_ini, origen_ef, [origen_ef], 0, None, frozenset())]
     mejor_g: dict[tuple[str, str | None], float] = {(origen_ef, None): espera_ini}
